@@ -1,0 +1,84 @@
+[
+  {
+    "id": "project-5-g5",
+    "title": "Project 5 (G5)",
+    "description": "Master the requirements for the Quiz App (React Native + JSON) project.",
+    "icon": "LayoutDashboard",
+    "questions": [
+      {
+        "id": "p5-1",
+        "question": "What tools are specified for Project 5 (G5)?",
+        "options": [
+          "React Native (Expo), JSON, React Navigation",
+          "Flutter, Firebase, Material UI",
+          "Vue.js, Pinia, Tailwind CSS",
+          "Swift, CoreData, UIKit"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "id": "p5-2",
+        "question": "Which screen is NOT explicitly mentioned in the Expected Outcome?",
+        "options": [
+          "Home Screen",
+          "Quiz Screen",
+          "Result Screen",
+          "User Profile Screen"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "id": "p5-3",
+        "question": "What is the source for question banks in this project?",
+        "options": [
+          "REST API",
+          "SQLite Database",
+          "External JSON files",
+          "Hardcoded arrays"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "id": "p5-4",
+        "question": "What feature is required for each question to enhance difficulty?",
+        "options": [
+          "Countdown Timer",
+          "Hint Button",
+          "Skip Option",
+          "Points Multiplier"
+        ],
+        "correctAnswer": 0
+      }
+    ]
+  },
+  {
+    "id": "web-dev",
+    "title": "Web Development",
+    "description": "Test your knowledge of HTML, CSS, and JavaScript fundamentals.",
+    "icon": "Code",
+    "questions": [
+      {
+        "id": "wd1",
+        "question": "What does CSS stand for?",
+        "options": [
+          "Computer Style Sheets",
+          "Cascading Style Sheets",
+          "Creative Style Sheets",
+          "Colorful Style Sheets"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "id": "wd2",
+        "question": "Which React hook is used for side effects?",
+        "options": [
+          "useState",
+          "useContext",
+          "useEffect",
+          "useReducer"
+        ],
+        "correctAnswer": 2
+      }
+    ]
+  }
+]
